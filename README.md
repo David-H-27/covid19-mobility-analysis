@@ -225,6 +225,17 @@ Although some temporal patterns coincided, the relationship appears complex and 
 
 ---
 
+## Project Documentation
+
+The following reports provide additional technical and analytical details about the project.
+
+Both reports are written in Portuguese.
+
+- [Technical Report](documentation/technical-report.pdf)
+- [Analytical Report](documentation/analytical-report.pdf)
+
+---
+
 ## Repository Structure
 
     covid19-mobility-analysis/
@@ -234,6 +245,10 @@ Although some temporal patterns coincided, the relationship appears complex and 
     |   |-- mobility-dashboard.png
     |   |-- data-model.png
     |   |-- power-query.png
+    |
+    |-- documentation/
+    |   |-- technical-report.pdf
+    |   |-- analytical-report.pdf
     |
     |-- README.md
 
