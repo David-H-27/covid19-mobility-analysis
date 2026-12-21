@@ -115,7 +115,7 @@ The model also includes the original source tables and a dedicated measures tabl
 
 ### Data Model
 
-![Power BI data model](screenshots/data-model.png)
+![Power BI data model](screenshots/data-model.png) 
 
 ---
 
