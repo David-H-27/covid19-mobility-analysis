@@ -254,6 +254,7 @@ Both reports are written in Portuguese.
 
 ---
 
+
 ## Repository Structure
 
     covid19-mobility-analysis/
@@ -269,6 +270,14 @@ Both reports are written in Portuguese.
     |   |-- analytical-report.pdf
     |
     |-- README.md
+
+### Release Assets
+
+The complete Power BI project is hosted separately in GitHub Releases due to its file size.
+
+- [covid19-mobility-analysis.pbix](../../releases/latest/download/covid19-mobility-analysis.pbix) (~146 MB)
+
+---
 
 ---
 
