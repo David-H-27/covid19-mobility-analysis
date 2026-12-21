@@ -243,6 +243,10 @@ The complete Power BI project is available for download.
 
 Microsoft Power BI Desktop is required to open the project.
 
+
+The project can be explored using the existing imported data. Refreshing the datasets may require updating local file paths and accessing the original data sources.
+
+
 ---
 
 
