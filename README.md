@@ -232,7 +232,8 @@ Although some temporal patterns coincided, the relationship appears complex and 
 
 The complete Power BI project is available for download.
 
-[![Download Power BI Project](https://img.shields.io/badge/Download-Power%20BI%20Project-F2C811?style=for-the-badge)](../../releases/latest)
+
+[![Download Power BI Project](https://img.shields.io/badge/Download-Power%20BI%20Project-F2C811?style=for-the-badge)](https://github.com/David-H-27/covid19-mobility-analysis/releases/latest)
 
 ### Instructions
 
