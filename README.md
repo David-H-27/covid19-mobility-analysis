@@ -95,12 +95,14 @@ A dimensional model based on a star schema approach was developed to support con
 
 The analytical model consists of two fact tables and two shared dimension tables.
 
+
 ### Fact Tables
 
 | Table | Description |
 |---|---|
-| Fact_Covid | COVID-19 cases, deaths and vaccination indicators |
-| Fact_Mobility | Workplace and retail and recreation mobility indicators |
+| `covid 19- tab facto` | COVID-19 cases, deaths and vaccination indicators |
+| `Mobilidade-tab facto` | Workplace and retail and recreation mobility indicators |
+
 
 ### Dimension Tables
 
