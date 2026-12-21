@@ -225,6 +225,24 @@ Although some temporal patterns coincided, the relationship appears complex and 
 
 ---
 
+
+## Download Power BI Project
+
+The complete Power BI project is available for download.
+
+[![Download Power BI Project](https://img.shields.io/badge/Download-Power%20BI%20Project-F2C811?style=for-the-badge)](../../releases/latest)
+
+### Instructions
+
+1. Download the `.pbix` file from the Releases section.
+2. Open the file using Microsoft Power BI Desktop.
+3. Explore the interactive dashboards and data model.
+
+Microsoft Power BI Desktop is required to open the project.
+
+---
+
+
 ## Project Documentation
 
 The following reports provide additional technical and analytical details about the project.
